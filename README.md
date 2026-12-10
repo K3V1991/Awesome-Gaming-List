@@ -102,6 +102,7 @@
 |:-:|:--|:--|
 | <img src="https://www.google.com/s2/favicons?domain=cheatcodes.com&amp;sz=64" width="24" alt=""> | [**Cheatcodes**](https://www.cheatcodes.com/systems/) | Find cheats, cheat codes, achievements, trophies, unlockables, hints, easter eggs, glitches and guides. |
 | <img src="https://www.google.com/s2/favicons?domain=cheatdb.com&amp;sz=64" width="24" alt=""> | [**Cheatdb**](http://cheatdb.com/) | Cheat database for PC and console games. |
+| <img src="https://www.google.com/s2/favicons?domain=gtacheats6.com&amp;sz=64" width="24" alt=""> | [**GTA Cheats 6**](https://gtacheats6.com/) | Searchable database of GTA cheat codes, phone numbers, and controller/PC combinations across platforms. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
