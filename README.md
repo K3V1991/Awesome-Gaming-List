@@ -238,6 +238,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=wemod.com&amp;sz=64" width="24" alt=""> | [**WeMod**](https://www.wemod.com/) | Thousands of free cheats and trainers for all your favorite single-player PC games. |
 | <img src="https://www.google.com/s2/favicons?domain=moonlight-stream.org&amp;sz=64" width="24" alt=""> | [**Moonlight**](https://moonlight-stream.org/) | Stream your collection of PC games from a GameStream-compatible PC to any supported device and play them remotely. |
 | <img src="https://www.google.com/s2/favicons?domain=geekuninstaller.com&amp;sz=64" width="24" alt=""> | [**Geek Uninstaller**](https://geekuninstaller.com/) | Deep and fast scanning that removes all leftovers. |
+| <img src="https://www.google.com/s2/favicons?domain=grimkeepcalculator.com&amp;sz=64" width="24" alt=""> | [**GrimKeep Calculator**](https://grimkeepcalculator.com/) | Free browser calculator for GrimKeep players: compare the damage of two dice rolls and check next-roll chances for 14 combo patterns. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
