@@ -211,6 +211,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**SharpKeys**](https://github.com/randyrants/sharpkeys) | A utility that manages a registry key allowing Windows to remap one key to any other key. |
 | <img src="https://www.google.com/s2/favicons?domain=stefansundin.github.io&amp;sz=64" width="24" alt=""> | [**SuperF4**](https://stefansundin.github.io/superf4/) | Kills the foreground program when you press Ctrl + Alt + F4. |
 | <img src="https://www.google.com/s2/favicons?domain=eartrumpet.app&amp;sz=64" width="24" alt=""> | [**EarTrumpet**](https://eartrumpet.app/) | Helps users better manage the volume controls of their computer. |
+| <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**MouseDrive**](https://github.com/MouseDrive/MouseDrive) | Turns your mouse and keyboard into a virtual wheel and pedals for racing games (vJoy on Windows, uinput on Linux). |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
