@@ -211,6 +211,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**SharpKeys**](https://github.com/randyrants/sharpkeys) | A utility that manages a registry key allowing Windows to remap one key to any other key. |
 | <img src="https://www.google.com/s2/favicons?domain=stefansundin.github.io&amp;sz=64" width="24" alt=""> | [**SuperF4**](https://stefansundin.github.io/superf4/) | Kills the foreground program when you press Ctrl + Alt + F4. |
 | <img src="https://www.google.com/s2/favicons?domain=eartrumpet.app&amp;sz=64" width="24" alt=""> | [**EarTrumpet**](https://eartrumpet.app/) | Helps users better manage the volume controls of their computer. |
+| <img src="https://www.google.com/s2/favicons?domain=tryklakk.com&amp;sz=64" width="24" alt=""> | [**Klakk**](https://tryklakk.com/en/windows/) | Plays mechanical keyboard sounds as you type on Windows. Choose from 14 sound packs and adjust the volume. Three-day trial, then US$6.99 plus applicable tax. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
