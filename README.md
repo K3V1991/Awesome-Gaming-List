@@ -206,6 +206,7 @@
 
 | | Name | Description |
 |:-:|:--|:--|
+| <img src="https://www.google.com/s2/favicons?domain=ceshousu.com&amp;sz=64" width="24" alt=""> | [**Ceshousu Hardware & Input Lab**](https://ceshousu.com/en/tools/) | Free zero-install browser diagnostics for mouse polling rate, gamepad stick drift, aim accuracy, switch double-click checks, and click speed. |
 | <img src="https://www.google.com/s2/favicons?domain=ds4-windows.com&amp;sz=64" width="24" alt=""> | [**DS4Windows**](https://ds4-windows.com/get-started/) | Gamepad input mapper and virtual emulator designed to connect your PlayStation controller (DualShock 3/4 and DualSense) to a Windows 10/11 PC. |
 | <img src="https://www.google.com/s2/favicons?domain=padcheck.io&amp;sz=64" width="24" alt=""> | [**PadCheck**](https://padcheck.io/) | Free, 100% local browser-based gamepad tester for PS5 DualSense, Xbox, Switch Pro & mobile controllers — check stick drift, deadzone, triggers, rumble motors, and polling rate with zero installs. |
 | <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**SharpKeys**](https://github.com/randyrants/sharpkeys) | A utility that manages a registry key allowing Windows to remap one key to any other key. |
