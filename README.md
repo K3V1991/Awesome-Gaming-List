@@ -171,6 +171,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=vpn.net&amp;sz=64" width="24" alt=""> | [**LogMeIn Hamachi**](https://www.vpn.net/) | Robust virtual private network that enables secure connections between multiple computers — share files, play private games, access servers, routers and firewalls. |
 | <img src="https://www.google.com/s2/favicons?domain=radmin-vpn.com&amp;sz=64" width="24" alt=""> | [**Radmin VPN**](https://www.radmin-vpn.com/) | Allows you to create virtual private networks that act like a LAN. |
 | <img src="https://www.google.com/s2/favicons?domain=zerotier.com&amp;sz=64" width="24" alt=""> | [**ZeroTier One**](https://www.zerotier.com/) | Creates secure networks between on-premise, cloud, desktop and mobile devices — combines the capabilities of VPN and SD-WAN. |
+| <img src="https://www.google.com/s2/favicons?domain=zippdesk.com&amp;sz=64" width="24" alt=""> | [**Zipp**](https://www.zippdesk.com/) | Low-latency remote desktop with up to 4K 144 FPS streaming, so you can play PC games from a phone, tablet or another computer; also handles multi-monitor sessions and file transfer. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
