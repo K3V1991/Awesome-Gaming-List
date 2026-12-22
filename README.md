@@ -158,6 +158,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=discord.com&amp;sz=64" width="24" alt=""> | [**Discord**](https://discord.com/) | A modern multiplatform VoIP application aimed at gamers, with a beautiful UI and support for multiple servers and channels. |
 | <img src="https://www.google.com/s2/favicons?domain=teamspeak.com&amp;sz=64" width="24" alt=""> | [**TeamSpeak**](https://teamspeak.com/en/) | Crystal clear sound to communicate with your teammates cross-platform, with military-grade security, lag-free performance and high reliability. |
 | <img src="https://www.google.com/s2/favicons?domain=mumble.info&amp;sz=64" width="24" alt=""> | [**Mumble**](https://www.mumble.info/) | Free, open source, low latency and high quality voice chat application. |
+| <img src="https://www.google.com/s2/favicons?domain=discoverse.net&amp;sz=64" width="24" alt=""> | [**Discoverse**](https://discoverse.net/discord) | Discord server list ranked by live chat and voice activity, to find gaming communities where people are talking now. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
