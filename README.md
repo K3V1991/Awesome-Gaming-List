@@ -238,6 +238,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=wemod.com&amp;sz=64" width="24" alt=""> | [**WeMod**](https://www.wemod.com/) | Thousands of free cheats and trainers for all your favorite single-player PC games. |
 | <img src="https://www.google.com/s2/favicons?domain=moonlight-stream.org&amp;sz=64" width="24" alt=""> | [**Moonlight**](https://moonlight-stream.org/) | Stream your collection of PC games from a GameStream-compatible PC to any supported device and play them remotely. |
 | <img src="https://www.google.com/s2/favicons?domain=geekuninstaller.com&amp;sz=64" width="24" alt=""> | [**Geek Uninstaller**](https://geekuninstaller.com/) | Deep and fast scanning that removes all leftovers. |
+| <img src="https://www.google.com/s2/favicons?domain=protagonistlabs.app&amp;sz=64" width="24" alt=""> | [**Shelf**](https://protagonistlabs.app/shelf/?utm_source=awesome-gaming-list&utm_medium=listing&utm_campaign=growth-2026-12) | Game library for Windows that puts Steam, Epic, GOG, Ubisoft Connect, itch.io, Xbox, Battle.net, EA and plain folders in one window and backs up your saves when you stop playing. Paid once, with a free 14-day trial. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
