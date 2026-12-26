@@ -210,6 +210,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=padcheck.io&amp;sz=64" width="24" alt=""> | [**PadCheck**](https://padcheck.io/) | Free, 100% local browser-based gamepad tester for PS5 DualSense, Xbox, Switch Pro & mobile controllers — check stick drift, deadzone, triggers, rumble motors, and polling rate with zero installs. |
 | <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**SharpKeys**](https://github.com/randyrants/sharpkeys) | A utility that manages a registry key allowing Windows to remap one key to any other key. |
 | <img src="https://www.google.com/s2/favicons?domain=stefansundin.github.io&amp;sz=64" width="24" alt=""> | [**SuperF4**](https://stefansundin.github.io/superf4/) | Kills the foreground program when you press Ctrl + Alt + F4. |
+| <img src="https://www.google.com/s2/favicons?domain=controllertest.com&sz=64" width="24" alt=""> | [**ControllerTest**](https://controllertest.com/tools/) | Free browser controller diagnostics: buttons, sticks, triggers, vibration, stick drift, circularity, deadzone, mapping and HID viewer. No download or sign-up; readings stay on device. Six languages. |
 | <img src="https://www.google.com/s2/favicons?domain=eartrumpet.app&amp;sz=64" width="24" alt=""> | [**EarTrumpet**](https://eartrumpet.app/) | Helps users better manage the volume controls of their computer. |
 
 **[⬆️ Back to Top](#table-of-contents)**
