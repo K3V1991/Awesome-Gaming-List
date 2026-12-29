@@ -91,6 +91,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=droidgamers.com&amp;sz=64" width="24" alt=""> | [**Droid Gamers**](https://www.droidgamers.com/) | The single platform reporting all happenings related to Android gaming. |
 | <img src="https://www.google.com/s2/favicons?domain=bluestacks.com&amp;sz=64" width="24" alt=""> | [**BlueStacks**](https://www.bluestacks.com/) | Emulate the Android environment on your PC and play your favorite Android games on a bigger display using a mouse or keyboard. |
 | <img src="https://www.google.com/s2/favicons?domain=play.google.com&amp;sz=64" width="24" alt=""> | [**Gamers GLTool**](https://play.google.com/store/apps/details?id=inc.trilokia.gfxtool.free&gl=US) | Advanced GFX optimizer tool for Android devices. |
+| <img src="https://www.google.com/s2/favicons?domain=github.com&amp;sz=64" width="24" alt=""> | [**Driver Driver**](https://github.com/chosen-man/driver-driver) | Download Turnip GPU drivers for Android emulators and keep a record of which build worked for each game. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
