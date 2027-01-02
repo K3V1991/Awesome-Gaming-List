@@ -279,6 +279,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=unity.com&amp;sz=64" width="24" alt=""> | [**Unity**](https://unity.com/) | A real-time 3D development platform for building 2D and 3D applications. |
 | <img src="https://www.google.com/s2/favicons?domain=godotengine.org&amp;sz=64" width="24" alt=""> | [**Godot**](https://godotengine.org/) | Provides a huge set of common tools, so you can just focus on making your game without reinventing the wheel. |
 | <img src="https://www.google.com/s2/favicons?domain=love2d.org&amp;sz=64" width="24" alt=""> | [**LÖVE**](https://love2d.org/) | Cross-platform framework for developing 2D video games. |
+| <img src="https://www.google.com/s2/favicons?domain=space3d.dev&amp;sz=64" width="24" alt=""> | [**Space3d**](https://space3d.dev/) | Rust game engine with a 3D scene editor and support for desktop and browser games. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
