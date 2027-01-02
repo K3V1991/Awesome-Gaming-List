@@ -66,7 +66,7 @@
 | <img src="https://www.google.com/s2/favicons?domain=gameinformer.com&amp;sz=64" width="24" alt=""> | [**Game Informer**](https://www.gameinformer.com/) | Trusted source for the latest and highest-rated video game news, reviews, previews, podcasts and features. |
 | <img src="https://www.google.com/s2/favicons?domain=eurogamer.net&amp;sz=64" width="24" alt=""> | [**Eurogamer**](https://www.eurogamer.net/) | One of the largest independent gaming websites in the UK, providing thorough news, reviews and game recommendations. |
 | <img src="https://www.google.com/s2/favicons?domain=indiedb.com&amp;sz=64" width="24" alt=""> | [**IndieDB**](https://www.indiedb.com/) | Database for all things related to indie gaming. |
-| <img src="https://www.google.com/s2/favicons?domain=pixelpulsenews.42web.io&sz=64" width="24" alt=""> | [**PixelPulse News**](https://pixelpulsenews.42web.io/) | Daily gaming news, release dates and patch notes, plus sourced reference lists such as every North American N64 release, with a source and check date on each row. |
+| <img src="https://www.google.com/s2/favicons?domain=pixelpulse-clj.pages.dev&sz=64" width="24" alt=""> | [**PixelPulse News**](https://pixelpulse-clj.pages.dev/) | Daily gaming news, release dates and patch notes, plus sourced reference lists such as every North American N64 release, with a source and check date on each row. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
