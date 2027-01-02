@@ -103,6 +103,7 @@
 |:-:|:--|:--|
 | <img src="https://www.google.com/s2/favicons?domain=cheatcodes.com&amp;sz=64" width="24" alt=""> | [**Cheatcodes**](https://www.cheatcodes.com/systems/) | Find cheats, cheat codes, achievements, trophies, unlockables, hints, easter eggs, glitches and guides. |
 | <img src="https://www.google.com/s2/favicons?domain=cheatdb.com&amp;sz=64" width="24" alt=""> | [**Cheatdb**](http://cheatdb.com/) | Cheat database for PC and console games. |
+| <img src="https://www.google.com/s2/favicons?domain=gamecheats.alwaysdata.net&amp;sz=64" width="24" alt=""> | [**Gamecheats**](https://gamecheats.alwaysdata.net/) | Single-player PC trainer guides with game-version and hotkey details; third-party download offers are subject to the source site's terms. |
 
 **[⬆️ Back to Top](#table-of-contents)**
 
